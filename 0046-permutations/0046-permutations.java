@@ -1,21 +1,25 @@
 class Solution {
-    List<List<Integer>> result = new ArrayList<>();
-    void followback(int[] nums,List<Integer> temp){
+    static void permuteseq(int[] nums,List<List<Integer>> ans,ArrayList<Integer> temp,boolean[] visited){
         if(temp.size() == nums.length){
-            result.add(new ArrayList<>(temp));
+            ans.add(new ArrayList<>(temp));
             return;
         }
-        for(int i = 0;i<nums.length;i++){
-            if(!temp.contains(nums[i])){
-                temp.add(nums[i]);
-                followback(nums,temp);
-                temp.remove(temp.size()-1);
-            }
-        }
-    }
+
+        for(int i = 0;i<visited.length;i++){
+                if(visited[i] == false){
+                    visited[i] = true;
+                    temp.add(nums[i]);
+                    permuteseq(nums,ans,temp,visited);
+                    visited[i] = false;
+                    temp.remove(temp.size()-1);
+                }
+        }  
+         }
     public List<List<Integer>> permute(int[] nums) {
-        List<Integer> temp = new ArrayList<>();
-        followback(nums,temp);
-        return result;
+        List<List<Integer>> ans = new ArrayList<>();
+        ArrayList<Integer> temp = new ArrayList<>();
+        boolean[] visited = new boolean[nums.length];
+        permuteseq(nums,ans,temp,visited);
+        return ans;
     }
 }

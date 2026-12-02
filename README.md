@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1773-count-items-matching-a-rule](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/1773-count-items-matching-a-rule) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/2553-separate-the-digits-in-an-array) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0867-transpose-matrix) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/2553-separate-the-digits-in-an-array) |
 | [2974-minimum-number-game](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/2974-minimum-number-game) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -329,4 +331,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0933-number-of-recent-calls) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->

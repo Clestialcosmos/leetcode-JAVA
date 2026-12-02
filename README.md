@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0739-daily-temperatures) |
 | [0766-toeplitz-matrix](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0896-monotonic-array) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Clestialcosmos/leetcode-JAVA/tree/master/0901-online-stock-span) |
 ## Greedy
 |  |

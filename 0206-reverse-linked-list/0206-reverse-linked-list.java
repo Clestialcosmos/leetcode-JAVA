@@ -10,19 +10,16 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-
-        Stack<Integer> st = new Stack<>();
-
-        while(head != null) {
-            st.push(head.val);
+        Stack<Integer> arr = new Stack<>();
+        while(head != null){
+            arr.push(head.val);
             head = head.next;
         }
-
         ListNode dummy = new ListNode(0);
         ListNode temp = dummy;
 
-        while(!st.isEmpty()) {
-            temp.next = new ListNode(st.pop());
+        while(!arr.isEmpty()) {
+            temp.next = new ListNode(arr.pop());
             temp = temp.next;
         }
 

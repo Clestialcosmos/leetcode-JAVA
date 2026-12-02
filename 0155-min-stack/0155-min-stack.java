@@ -1,29 +1,28 @@
 class MinStack {
-    Stack<Integer> normalStk;
-    Stack<Integer> minStk;
+    Stack<Integer> normal;
+    Stack<Integer> minstk;
 
-    public MinStack() {  //Constructor call
-        normalStk = new Stack<>();
-        minStk = new Stack<>();
+    public MinStack() {
+        normal = new Stack<>();
+        minstk = new Stack<>();
     }
     
     public void push(int value) {
-        normalStk.push(value);
-        if(minStk.isEmpty() || minStk.peek() >= value) minStk.push(value);
+        normal.push(value);
+        if(minstk.isEmpty() || minstk.peek() >= value) minstk.push(value);
     }
     
     public void pop() {
-        int temp = normalStk.pop();
-        if(temp == minStk.peek()) minStk.pop();
-        
+        int temp = normal.pop();
+        if(temp == minstk.peek()) minstk.pop();
     }
     
     public int top() {
-        return normalStk.peek();
+        return normal.peek();
     }
     
     public int getMin() {
-        return minStk.peek();
+        return minstk.peek();
     }
 }
 

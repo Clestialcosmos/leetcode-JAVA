@@ -17,6 +17,7 @@ public class Solution {
             first = first.next;
             second = second.next.next;
             if(first == second) return true;
+
         }
         return false;
     }

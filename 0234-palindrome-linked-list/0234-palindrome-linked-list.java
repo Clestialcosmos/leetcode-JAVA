@@ -1,27 +1,27 @@
-import java.util.ArrayList;
-
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        ArrayList<Integer> ajay = new ArrayList<>();
-
-        ListNode temp = head;
-        while (temp != null) {
-            ajay.add(temp.val);
-            temp = temp.next;
+        ArrayList<Integer> arr = new ArrayList<>();
+        while(head != null){
+            arr.add(head.val);
+            head = head.next;
         }
-
         int start = 0;
-        int end = ajay.size() - 1;
-
-        while (start <= end) {
-            if (ajay.get(start).equals(ajay.get(end))) {
-                start++;
-                end--;
-            } else {
-                return false;
-            }
+        int end = arr.size()-1;
+        while(start <= end){
+           if(!arr.get(start).equals(arr.get(end))) return false;
+            start++;
+            end--;
         }
-
         return true;
     }
 }
